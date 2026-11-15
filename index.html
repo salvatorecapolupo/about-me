@@ -420,7 +420,7 @@ footer .cc-icons img {
   <div class="table-responsive">
     <table id="repoTableWrapper" class="table table-sm display w-100">
       <thead>
-        <tr> <th>Nome</th> <th>Descrizione</th> </tr>
+        <tr> <th>Nome</th> <th>Descrizione</th> <th>Classe</th> </tr>
       </thead>
       <tbody id="repoTable"></tbody>
     </table>
@@ -488,7 +488,7 @@ footer .cc-icons img {
       <img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="BY">
       <img src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" alt="NC">
     </span>
-    <br>Ultimo aggiornamento: <strong style="color:var(--text)">8 ottobre 2026</strong>
+    <br>Ultimo aggiornamento: <strong style="color:var(--text)">15 novembre 2026</strong>
      <a href='http://www.freevisitorcounters.com'>freevisitorcounterss Homepage</a> <script type='text/javascript' src='https://www.freevisitorcounters.com/auth.php?id=5ef628922808c4b0fa7be821546dfb134f735d8d'></script>
 <script type="text/javascript" src="https://www.freevisitorcounters.com/en/home/counter/1503606/t/0"></script>
   </p>
@@ -510,6 +510,7 @@ function generateRepoTable(repos) {
     tr.innerHTML = `
       <td><a href="${r.url}" class="repo-link" target="_blank"><strong>${r.name}</strong></a></td>
       <td style="color:var(--muted)">${r.description}</td>
+      <td>${r.classe ?? ''}</td>
     `;
     tbody.appendChild(tr);
   });
