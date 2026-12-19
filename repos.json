@@ -1,27 +1,9 @@
 [
   {
-    "name": "[ TPSIT ] IEEE 754 - Virgola mobile (32)",
-    "description": "Conversione decimale - binario e viceversa, secondo uno degli algoritmi numerici più famosi al mondo.",
-    "url": "https://salvatorecapolupo.github.io/ieee754",
-    "classe": "3,4"
-  },
-  {
-    "name": "[ TPSIT ] Quiz interattivi (alpha)",
-    "description": "Quiz interattivi da personalizzare.",
-    "url": "https://salvatorecapolupo.github.io/quiz",
-    "classe": "1,2,3,4,5"
-  },
-  {
-    "name": "[ TPSIT ] Macchina di Turing interattiva (alpha)",
-    "description": "Come funziona una macchina di Turing, mediante semplici esempi di codice.",
-    "url": "https://salvatorecapolupo.github.io/turing-machine",
-    "classe": "4,5"
-  },
-  {
-    "name": "[ TPSIT ] Game - Tabella ASCII",
-    "description": "Comprendere la codifica della tabella ASCII originale a 7 bit.",
-    "url": "https://salvatorecapolupo.github.io/ASCII",
-    "classe": "2,3"
+    "name": "[ INFORMATICA ] 100",
+    "description": "JavaScript solution to the classic 123456789 = 100 puzzle, displaying every valid expression with a typewriter animation.",
+    "url": "https://salvatorecapolupo.github.io/100/",
+    "classe": "1,2"
   },
   {
     "name": "[ TPSIT, Informatica ] 4java - Corso Java interattivo",
@@ -30,142 +12,10 @@
     "classe": "3,4"
   },
   {
-    "name": "[ Sistemi ] Preferisci internet o un cane? ",
-    "description": "È il classico esempio di Andrew S. Tanenbaum per spiegare il concetto di banda e, più in generale, perché una rete con grande banda può essere superata da un mezzo fisico che trasporta dati. ",
-    "url": "https://salvatorecapolupo.github.io/cane",
-    "classe": "3"
-  },
-  {
-    "name": "[ Sistemi, TPSIT ] Bluetooth (BT) ",
-    "description": "(Demo alpha)",
-    "url": "https://salvatorecapolupo.github.io/BT",
-    "classe": "4"
-  },
-  {
-    "name": "[ TPSIT ] Von Neumann Machine ",
-    "description": "Emulatore della macchina di Von Neumann (semplificata)",
-    "url": "https://vonsim.guglio.net/",
-    "classe": "3"
-  },
-  {
-    "name": "[ INFORMATICA ] Array e Matrici in C++",
-    "description": "Dispensa su array e matrici in C++, con esempi pratici e principali operazioni.",
-    "url": "https://salvatorecapolupo.github.io/about-me/PDF/C++_Array_e_Matrici.pdf",
-    "classe": "2,3"
-  },
-  {
-    "name": "[ INFORMATICA ] Fizz Buzz",
-    "description": "Esercizio Fizz Buzz in C++, utile per apprendere strutture di controllo e logica di programmazione.",
-    "url": "https://salvatorecapolupo.github.io/about-me/PDF/C++_informatica_Fizz_Buzz.pdf",
-    "classe": "1,2"
-  },
-  {
-    "name": "[ INFORMATICA, SISTEMI, TPSIT ] Aritmetica modulo N",
-    "description": "Introduzione all'aritmetica modulare, con definizioni, proprietà ed esempi applicativi.",
-    "url": "https://salvatorecapolupo.github.io/about-me/PDF/Dispensa_aritmetica_modulo_N.pdf",
-    "classe": "3,4"
-  },
-  {
-    "name": "[ SISTEMI ] Topologie delle reti",
-    "description": "Panoramica delle principali topologie di rete, con vantaggi, svantaggi e casi d'uso.",
-    "url": "https://salvatorecapolupo.github.io/about-me/PDF/Dispensa_topologie_di_rete.pdf",
-    "classe": "3,4"
-  },
-  {
-    "name": "[ INFORMATICA, SISTEMI, TPSIT ] IA - Intelligenza Artificiale Generativa - like a pro",
-    "description": "Guida pratica all'utilizzo dell'intelligenza artificiale generativa per studio, produttività e sviluppo di competenze.",
-    "url": "https://salvatorecapolupo.github.io/about-me/PDF/IA_like_a_pro-capolupo.pdf",
-    "classe": "5"
-  },
-  {
-    "name": "[ SISTEMI ] Server RADIUS",
-    "description": "Dispensa sul protocollo RADIUS per autenticazione, autorizzazione e accounting nelle reti.",
-    "url": "https://salvatorecapolupo.github.io/about-me/PDF/RADIUS.pdf",
-    "classe": "4"
-  },
-  {
-    "name": "[ TPSIT ] RESTful API",
-    "description": "Introduzione ai principi delle RESTful API, ai metodi HTTP e alla progettazione di servizi web.",
-    "url": "https://salvatorecapolupo.github.io/about-me/PDF/RESTful_API.pdf",
-    "classe": "4,5"
-  },
-  {
-    "name": "[ SISTEMI, TPSIT ] MFA (Multi-Factory Authentication)",
-    "description": "Guida all'autenticazione multifattore (MFA), ai vantaggi e ai principali metodi di verifica dell'identità.",
-    "url": "https://salvatorecapolupo.github.io/about-me/PDF/autenticazione_MFA.pdf",
-    "classe": "4,5"
-  },
-  {
-    "name": "[ TPSIT, GPOI ] Business Continuity",
-    "description": "Introduzione alla business continuity e alle strategie per garantire la continuità operativa di un'organizzazione.",
-    "url": "https://salvatorecapolupo.github.io/about-me/PDF/business_continuity.pdf",
-    "classe": "5"
-  },
-  {
-    "name": "[ SISTEMI, TPSIT ] Firma digitale e firma elettronica",
-    "description": "Confronto tra firma digitale e firma elettronica, con aspetti tecnici, normativi e applicativi.",
-    "url": "https://salvatorecapolupo.github.io/about-me/PDF/firma_digitale_o_elettronica.pdf",
-    "classe": "4,5"
-  },
-  {
-    "name": "[ TPSIT ] Guida JS - Introduzione",
-    "description": "Guida introduttiva a JavaScript con sintassi di base, variabili, funzioni ed esempi pratici.",
-    "url": "https://salvatorecapolupo.github.io/about-me/PDF/guida_JS-1.pdf",
-    "classe": "3"
-  },
-  {
-    "name": "[ INFORMATICA, TPSIT ] IA - Cos'è Hugging Face",
-    "description": "Introduzione alla piattaforma Hugging Face e all'utilizzo di modelli di intelligenza artificiale open source.",
-    "url": "https://salvatorecapolupo.github.io/about-me/PDF/huggingface-capolupo.pdf",
-    "classe": "5"
-  },
-  {
-    "name": "[ SISTEMI ] Assembly - Ragionando sul linguaggio",
-    "description": "Dispensa dedicata ai concetti fondamentali della programmazione Assembly e al funzionamento dell'architettura del processore.",
-    "url": "https://salvatorecapolupo.github.io/about-me/PDF/ragionando-assembly-capolupo.pdf",
-    "classe": "3"
-  },
-  {
-    "name": "[ SISTEMI, TPSIT ] Reti Mobile",
-    "description": "Introduzione alle reti mobili, alle tecnologie cellulari e alla loro evoluzione dalle prime alle moderne generazioni.",
-    "url": "https://salvatorecapolupo.github.io/about-me/PDF/reti%20mobile.pdf",
-    "classe": "4"
-  },
-  {
-    "name": "[ INFORMATICA, SISTEMI, TPSIT ] Sistemi operativi",
-    "description": "Dispensa sui sistemi operativi, con focus su processi, memoria, file system e gestione delle risorse.",
-    "url": "https://salvatorecapolupo.github.io/about-me/PDF/sistemi_operativi.pdf",
-    "classe": "3"
-  },
-  {
-    "name": "[ SISTEMI ] Traccia 2026 e soluzione proposta (maturità)",
-    "description": "Svolgimento completo della seconda prova di Sistemi e Reti 2026, con analisi dei requisiti, progettazione della rete, piano di indirizzamento e risoluzione di tutti i quesiti.",
-    "url": "https://salvatorecapolupo.github.io/about-me/PDF/soluzione_sistemi_2026.pdf",
-    "classe": "5"
-  },
-  {
-    "name": "[ SISTEMI, TPSIT ] SSH",
-    "description": "Guida al protocollo SSH per l'accesso remoto sicuro, l'autenticazione e il trasferimento di file.",
-    "url": "https://salvatorecapolupo.github.io/about-me/PDF/ssh.pdf",
-    "classe": "4"
-  },
-  {
-    "name": "[ INFORMATICA, SISTEMI, TPSIT ] Prompt MS DOS - Terminale Windows",
-    "description": "Guida all'utilizzo del terminale di Windows, con i principali comandi e strumenti da riga di comando.",
-    "url": "https://salvatorecapolupo.github.io/about-me/PDF/terminale_windows_capolupo.pdf",
-    "classe": "3"
-  },
-  {
-    "name": "[ TPSIT ] Thread java e reti di Petri (cenni)",
-    "description": "Dispensa sui thread in Java, con introduzione alla concorrenza, sincronizzazione e programmazione multithread.",
-    "url": "https://salvatorecapolupo.github.io/about-me/PDF/thread_java_petri.pdf",
-    "classe": "4"
-  },
-  {
-    "name": "[ INFORMATICA ] 100",
-    "description": "JavaScript solution to the classic 123456789 = 100 puzzle, displaying every valid expression with a typewriter animation.",
-    "url": "https://salvatorecapolupo.github.io/100/",
-    "classe": "1,2"
+    "name": "[ INFORMATICA, MATEMATICA, TPSIT ] 8 regine",
+    "description": "Gioco interattivo delle otto regine",
+    "url": "https://salvatorecapolupo.github.io/ottoregine/",
+    "classe": "1,2,3,4,5"
   },
   {
     "name": "[ SISTEMI ] 8086",
@@ -192,6 +42,24 @@
     "classe": "0"
   },
   {
+    "name": "[ INFORMATICA, SISTEMI, TPSIT ] Aritmetica modulo N",
+    "description": "Introduzione all'aritmetica modulare, con definizioni, proprietà ed esempi applicativi.",
+    "url": "https://salvatorecapolupo.github.io/about-me/PDF/Dispensa_aritmetica_modulo_N.pdf",
+    "classe": "3,4"
+  },
+  {
+    "name": "[ INFORMATICA ] Array e Matrici in C++",
+    "description": "Dispensa su array e matrici in C++, con esempi pratici e principali operazioni.",
+    "url": "https://salvatorecapolupo.github.io/about-me/PDF/C++_Array_e_Matrici.pdf",
+    "classe": "2,3"
+  },
+  {
+    "name": "[ SISTEMI ] Assembly - Ragionando sul linguaggio",
+    "description": "Dispensa dedicata ai concetti fondamentali della programmazione Assembly e al funzionamento dell'architettura del processore.",
+    "url": "https://salvatorecapolupo.github.io/about-me/PDF/ragionando-assembly-capolupo.pdf",
+    "classe": "3"
+  },
+  {
     "name": "[ INFORMATICA, SISTEMI, TPSIT ] binary-subnet",
     "description": "Conversione Binario Decimale: Regole, Tabella e 100 Esercizi con Soluzione",
     "url": "https://salvatorecapolupo.github.io/binary-subnet/",
@@ -210,6 +78,12 @@
     "classe": "4"
   },
   {
+    "name": "[ Sistemi, TPSIT ] Bluetooth (BT) ",
+    "description": "(Demo alpha)",
+    "url": "https://salvatorecapolupo.github.io/BT",
+    "classe": "4"
+  },
+  {
     "name": "[ INFORMATICA, TPSIT ] bogo-sort-visualization",
     "description": "Visualizzazione dell'algoritmo bogo sort o stupid sort.",
     "url": "https://salvatorecapolupo.github.io/bogo-sort-visualization/",
@@ -222,10 +96,22 @@
     "classe": "2,3"
   },
   {
+    "name": "[ TPSIT, GPOI ] Business Continuity",
+    "description": "Introduzione alla business continuity e alle strategie per garantire la continuità operativa di un'organizzazione.",
+    "url": "https://salvatorecapolupo.github.io/about-me/PDF/business_continuity.pdf",
+    "classe": "5"
+  },
+  {
     "name": "[ INFORMATICA ] chatbot",
     "description": "Chatbot rogersiano, versione alpha. ",
     "url": "https://salvatorecapolupo.github.io/chatbot/",
     "classe": "5"
+  },
+  {
+    "name": "[ SISTEMI, TPSIT ] ciclo-fde",
+    "description": "Simulatore del ciclo macchina Fetch-Decode-Execute, pensato per mostrare i passaggi della CPU alla LIM.",
+    "url": "https://salvatorecapolupo.github.io/ciclo-fde/",
+    "classe": "3"
   },
   {
     "name": "[ INFORMATICA, TPSIT ] classificatore",
@@ -264,15 +150,39 @@
     "classe": "1,2"
   },
   {
+    "name": "[ INFORMATICA, TPSIT ] complessita",
+    "description": "Guida interattiva alle classi di complessità computazionale.",
+    "url": "https://salvatorecapolupo.github.io/complessita/",
+    "classe": "4,5"
+  },
+  {
     "name": "[ INFORMATICA, TPSIT ] completalo",
     "description": "Completalo è un quiz interattivo di recupero competenze progettato per allenare futuri programmatori a fare uso della logica, dell'intuito, della capacità di inferenza e di deduzione. Metti alla prova la tua conoscenza della sintassi HTML e C++ riempiendo gli spazi vuoti direttamente all'interno di snippet di codice reali.",
     "url": "https://salvatorecapolupo.github.io/completalo/",
     "classe": "2,3"
   },
   {
+    "name": "[ INFORMATICA, TPSIT ] completatore",
+    "description": "Completatore di frasi con criteri diversi, dagli n-gram fino agli LLM, per capire come funziona la predizione del testo.",
+    "url": "https://salvatorecapolupo.github.io/completatore/",
+    "classe": "5"
+  },
+  {
+    "name": "[ PROGETTI OPEN ] converti-facile",
+    "description": "Convertitore gratuito multi-formato, app desktop in Python realizzata con Claude.",
+    "url": "https://github.com/salvatorecapolupo/converti-facile",
+    "classe": "0"
+  },
+  {
     "name": "[ SISTEMI, TPSIT ] convertiamo",
     "description": "Convertitore hex decimale binario ",
     "url": "https://salvatorecapolupo.github.io/convertiamo/",
+    "classe": "3"
+  },
+  {
+    "name": "[ INFORMATICA, SISTEMI, TPSIT ] cpp-potenziamento-tpsit",
+    "description": "Percorso guidato passo passo per imparare a convertire un numero da decimale a binario.",
+    "url": "https://salvatorecapolupo.github.io/cpp-potenziamento-tpsit/",
     "classe": "3"
   },
   {
@@ -298,6 +208,18 @@
     "description": "Risolutore automatico con spiegazione dei passaggi dell'algoritmo RSA. Funzione hash spiegata con simulatore. ",
     "url": "https://salvatorecapolupo.github.io/cryptography-basics/",
     "classe": "5"
+  },
+  {
+    "name": "[ INFORMATICA ] deep-gorilla",
+    "description": "Deep Gorillupo, un videogioco che rifà Gorilla.bas, il retrogame IBM dell'epoca MS-DOS.",
+    "url": "https://salvatorecapolupo.github.io/deep-gorilla/",
+    "classe": "1,2,3"
+  },
+  {
+    "name": "[ PROGETTI OPEN ] devistudiare",
+    "description": "Screensaver fullscreen in Python/Pygame ispirato a 2001: Odissea nello spazio: stelle in warp e, al centro, la scritta «DEVI STUDIARE».",
+    "url": "https://github.com/salvatorecapolupo/devistudiare",
+    "classe": "0"
   },
   {
     "name": "[ INFORMATICA, SISTEMI, TPSIT ] didattica",
@@ -336,10 +258,28 @@
     "classe": "3"
   },
   {
+    "name": "[ SISTEMI, TPSIT ] Firma digitale e firma elettronica",
+    "description": "Confronto tra firma digitale e firma elettronica, con aspetti tecnici, normativi e applicativi.",
+    "url": "https://salvatorecapolupo.github.io/about-me/PDF/firma_digitale_o_elettronica.pdf",
+    "classe": "4,5"
+  },
+  {
+    "name": "[ INFORMATICA ] Fizz Buzz",
+    "description": "Esercizio Fizz Buzz in C++, utile per apprendere strutture di controllo e logica di programmazione.",
+    "url": "https://salvatorecapolupo.github.io/about-me/PDF/C++_informatica_Fizz_Buzz.pdf",
+    "classe": "1,2"
+  },
+  {
     "name": "[ INFORMATICA, SISTEMI, TPSIT ] frattali",
     "description": "Foresta di Felci Frattali Animata",
     "url": "https://salvatorecapolupo.github.io/frattali/",
     "classe": "3,4"
+  },
+  {
+    "name": "[ TPSIT ] Game - Tabella ASCII",
+    "description": "Comprendere la codifica della tabella ASCII originale a 7 bit.",
+    "url": "https://salvatorecapolupo.github.io/ASCII",
+    "classe": "2,3"
   },
   {
     "name": "[ INFORMATICA, SISTEMI, TPSIT ] generatore-di-password",
@@ -360,10 +300,34 @@
     "classe": "1,2,3,4,5"
   },
   {
+    "name": "[ TPSIT ] Guida JS - Introduzione",
+    "description": "Guida introduttiva a JavaScript con sintassi di base, variabili, funzioni ed esempi pratici.",
+    "url": "https://salvatorecapolupo.github.io/about-me/PDF/guida_JS-1.pdf",
+    "classe": "3"
+  },
+  {
     "name": "[ INFORMATICA, TPSIT ] hanoi",
     "description": "Implementazione interattiva delle torri di Hanoi",
     "url": "https://salvatorecapolupo.github.io/hanoi/",
     "classe": "2,3"
+  },
+  {
+    "name": "[ INFORMATICA, TPSIT ] IA - Cos'è Hugging Face",
+    "description": "Introduzione alla piattaforma Hugging Face e all'utilizzo di modelli di intelligenza artificiale open source.",
+    "url": "https://salvatorecapolupo.github.io/about-me/PDF/huggingface-capolupo.pdf",
+    "classe": "5"
+  },
+  {
+    "name": "[ INFORMATICA, SISTEMI, TPSIT ] IA - Intelligenza Artificiale Generativa - like a pro",
+    "description": "Guida pratica all'utilizzo dell'intelligenza artificiale generativa per studio, produttività e sviluppo di competenze.",
+    "url": "https://salvatorecapolupo.github.io/about-me/PDF/IA_like_a_pro-capolupo.pdf",
+    "classe": "5"
+  },
+  {
+    "name": "[ TPSIT ] IEEE 754 - Virgola mobile (32)",
+    "description": "Conversione decimale - binario e viceversa, secondo uno degli algoritmi numerici più famosi al mondo.",
+    "url": "https://salvatorecapolupo.github.io/ieee754",
+    "classe": "3,4"
   },
   {
     "name": "[ INFORMATICA, MATEMATICA ] inevitabile",
@@ -396,6 +360,18 @@
     "classe": "4"
   },
   {
+    "name": "[ TPSIT ] JS masterclass",
+    "description": "50 esempi di codice Javascript per micro-learning ",
+    "url": "https://github.com/salvatorecapolupo/js_masterclass",
+    "classe": "3,4"
+  },
+  {
+    "name": "[ TPSIT, INFORMATICA ] js_bubble_sort",
+    "description": "Bubble sort in JS - vecchia versione",
+    "url": "https://salvatorecapolupo.github.io/js_bubble_sort/",
+    "classe": "3,4,5"
+  },
+  {
     "name": "[ TPSIT ] json",
     "description": "Utenti da Gist JSON - Demo incompleta",
     "url": "https://salvatorecapolupo.github.io/json/",
@@ -406,24 +382,6 @@
     "description": "JS Playground INTERattivo",
     "url": "https://salvatorecapolupo.github.io/jsrunner/",
     "classe": "2,3"
-  },
-  {
-    "name": "[ TPSIT, INFORMATICA ] js_bubble_sort",
-    "description": "Bubble sort in JS - vecchia versione",
-    "url": "https://salvatorecapolupo.github.io/js_bubble_sort/",
-    "classe": "3,4,5"
-  },
-  {
-    "name": "[ TPSIT ] The Kernel Breach",
-    "description": "Versione alpha - The Kernel Breach è un mini-gioco di ruolo (RPG) testuale ambientato in un sistema operativo ostile. Vestirai i panni di un hacker il cui obiettivo è penetrare nel \"Core\" del sistema e causare un crash controllato prima che il Garbage Collector ti elimini.",
-    "url": "https://salvatorecapolupo.github.io/js_game/",
-    "classe": "3,4"
-  },
-  {
-    "name": "j[ TPSIT ] JS masterclass",
-    "description": "50 esempi di codice Javascript per micro-learning ",
-    "url": "https://github.com/salvatorecapolupo/js_masterclass",
-    "classe": "3,4"
   },
   {
     "name": "[ TPSIT ] labirinto",
@@ -448,6 +406,12 @@
     "description": "Ars Magna — Lullo Machine - Simulatore online",
     "url": "https://salvatorecapolupo.github.io/lullo-machine/",
     "classe": "1,2,3"
+  },
+  {
+    "name": "[ TPSIT ] Macchina di Turing interattiva (alpha)",
+    "description": "Come funziona una macchina di Turing, mediante semplici esempi di codice.",
+    "url": "https://salvatorecapolupo.github.io/turing-machine",
+    "classe": "4,5"
   },
   {
     "name": "[ TPSIT ] markov",
@@ -486,6 +450,12 @@
     "classe": "1,2,3,4,5"
   },
   {
+    "name": "[ SISTEMI, TPSIT ] MFA (Multi-Factory Authentication)",
+    "description": "Guida all'autenticazione multifattore (MFA), ai vantaggi e ai principali metodi di verifica dell'identità.",
+    "url": "https://salvatorecapolupo.github.io/about-me/PDF/autenticazione_MFA.pdf",
+    "classe": "4,5"
+  },
+  {
     "name": "[ INFORMATICA, MATEMATICA ] montyhall",
     "description": "Simulatore del gioco di Monty Hall. È meglio cambiare scelta o rimanere sulla stessa?",
     "url": "https://salvatorecapolupo.github.io/montyhall/",
@@ -504,12 +474,6 @@
     "classe": "5"
   },
   {
-    "name": "[ INFORMATICA, MATEMATICA, TPSIT ] 8 regine",
-    "description": "Gioco interattivo delle otto regine",
-    "url": "https://salvatorecapolupo.github.io/ottoregine/",
-    "classe": "1,2,3,4,5"
-  },
-  {
     "name": "[ INFORMATICA ] paesaggio",
     "description": "Paesaggio disegnato da Gemini Google in HTML - versione free",
     "url": "https://salvatorecapolupo.github.io/paesaggio/",
@@ -522,238 +486,21 @@
     "classe": "1,2,3,4,5"
   },
   {
+    "name": "[ INFORMATICA, MATEMATICA ] playear",
+    "description": "Calendario diviso: legge le date dell'anno come divisione gg/mm/aaaa e le mostra in un grafico animato con la spiegazione matematica.",
+    "url": "https://salvatorecapolupo.github.io/playear/",
+    "classe": "3,4"
+  },
+  {
     "name": "[ INFORMATICA, MATEMATICA ] potenziamento-tpsit",
     "description": "Questo progetto fornisce un'interfaccia web pulita e reattiva per tre delle operazioni di conversione più comuni e spesso tediose per sviluppatori e studenti di informatica. È costruito seguendo gli standard moderni del web (ES6+, CSS Flexbox/Grid), senza alcuna libreria esterna.",
     "url": "https://salvatorecapolupo.github.io/potenziamento-tpsit/",
     "classe": "3,4,5"
   },
   {
-    "name": "[ TPSIT ] privacy",
-    "description": "MASTER_FINGERPRINT_SCANNER",
-    "url": "https://salvatorecapolupo.github.io/privacy/",
-    "classe": "5"
-  },
-  {
-    "name": "[ INFORMATICA ] problemi_di_programmazione",
-    "description": "Raccolta di problemi classici di programmazione, risolti in Python",
-    "url": "https://github.com/salvatorecapolupo/problemi_di_programmazione",
-    "classe": "3,4"
-  },
-  {
-    "name": "[ INFORMATICA ] prolog",
-    "description": "Tau Prolog è una piattaforma Prolog che supporta la programmazione logica basata su vincoli, che è una forma estesa di programmazione logica. Tau Prolog emula Prolog attraverso l'implementazione di un interprete o compilatore che comprende tutte le regole e i meccanismi di inferenza.",
-    "url": "https://salvatorecapolupo.github.io/prolog/",
-    "classe": "5"
-  },
-  {
-    "name": "[ INFORMATICA, TPSIT ] puzzlecode",
-    "description": "Un gioco di programmazione per programmatori in erba.",
-    "url": "https://salvatorecapolupo.github.io/puzzlecode/",
-    "classe": "1,2,3"
-  },
-  {
-    "name": "[ INFORMATICA, TPSIT ] quick-sort-visualization",
-    "description": "Visualizzazione dell'algoritmo quick sort.",
-    "url": "https://salvatorecapolupo.github.io/quick-sort-visualization/",
-    "classe": "3,4"
-  },
-  {
-    "name": "[ INFORMATICA, TPSIT ] randomwalk",
-    "description": "Simulatore di random walk",
-    "url": "https://salvatorecapolupo.github.io/randomwalk/",
-    "classe": "4,5"
-  },
-  {
-    "name": "[ INFORMATICA, TPSIT ] recapJS",
-    "description": "Un ripasso generale degli argomenti inerenti JS e promise.",
-    "url": "https://salvatorecapolupo.github.io/recapJS/",
-    "classe": "5"
-  },
-  {
-    "name": "[ SISTEMI ] rete",
-    "description": "Simulatore di rete e delle funzionalità di Cisco Packet Tracker, ovviamente solo in parte.",
-    "url": "https://salvatorecapolupo.github.io/rete/",
-    "classe": "3,4,5"
-  },
-  {
-    "name": "[ SISTEMI ] rfc862",
-    "description": "Simulazione Echo Server con Animazione (RFC 862)",
-    "url": "https://salvatorecapolupo.github.io/rfc862/",
-    "classe": "4,5"
-  },
-  {
-    "name": "[ SISTEMI ] routing1",
-    "description": "Simulatore online di algoritmo di cammini minimi",
-    "url": "https://github.com/salvatorecapolupo/routing1",
-    "classe": "4,5"
-  },
-  {
-    "name": "[ SISTEMI ] rsa",
-    "description": "Risolutore automatico con spiegazione dei passaggi dell'algoritmo RSA",
-    "url": "https://salvatorecapolupo.github.io/rsa/",
-    "classe": "5"
-  },
-  {
-    "name": "[ SISTEMI ] rsa-con-chiavi",
-    "description": "RSA Cifratura e Decifratura Online",
-    "url": "https://salvatorecapolupo.github.io/rsa-con-chiavi/",
-    "classe": "5"
-  },
-  {
-    "name": "[ INFORMATICA, TPSIT ] scuola",
-    "description": "Problemi intermedi e avanzati in C++",
-    "url": "https://github.com/salvatorecapolupo/scuola",
-    "classe": "3,4"
-  },
-  {
-    "name": "[ INFORMATICA, MATEMATICA ] serie-numeriche",
-    "description": "Serie numeriche multiple su diagramma a dispersione.",
-    "url": "https://salvatorecapolupo.github.io/serie-numeriche/",
-    "classe": "4"
-  },
-  {
-    "name": "[ INFORMATICA, MATEMATICA ] simpson",
-    "description": "Il paradosso di Simpson interattivo ",
-    "url": "https://salvatorecapolupo.github.io/simpson/",
-    "classe": "4,5"
-  },
-  {
-    "name": "[ INFORMATICA, SISTEMI ] sistema",
-    "description": "Sistema con feedback e funzione di trasferimento editabile.",
-    "url": "https://salvatorecapolupo.github.io/sistema/",
-    "classe": "1,2,3,4,5"
-  },
-  {
-    "name": "[ SISTEMI ] sistemi_e_reti",
-    "description": "Un ripasso generale degli argomenti a partire dal quarto anno. Per istituti tecnici informatici. ",
-    "url": "https://salvatorecapolupo.github.io/sistemi_e_reti/",
-    "classe": "4,5"
-  },
-  {
-    "name": "[ SISTEMI, TPSIT ] so",
-    "description": "",
-    "url": "https://salvatorecapolupo.github.io/so/",
-    "classe": "1,3"
-  },
-  {
-    "name": "[ INFORMATICA ] sql-game (beta)",
-    "description": "Una strategia di gamification per apprendere le basi di SQL. ",
-    "url": "https://salvatorecapolupo.github.io/sql-game/",
-    "classe": "3,4,5"
-  },
-  {
-    "name": "[ INFORMATICA ] sql-mistery",
-    "description": "Un prototipo di gioco basato su SQL, pre-alpha. ",
-    "url": "https://salvatorecapolupo.github.io/sql-mistery/",
-    "classe": "3,4,5"
-  },
-  {
-    "name": "[ INFORMATICA ] sql_normal_forms",
-    "description": "SQL Normalization Quiz",
-    "url": "https://salvatorecapolupo.github.io/sql_normal_forms/",
-    "classe": "4,5"
-  },
-  {
-    "name": "[ INFORMATICA ] sql_quiz",
-    "description": "Un quiz su SQL a risposta aperta/chiusa/a completamento. ",
-    "url": "https://salvatorecapolupo.github.io/sql_quiz/",
-    "classe": "4,5"
-  },
-  {
-    "name": "[ SISTEMI ] sum-check-protocol",
-    "description": "Questo protocollo viene spesso utilizzato per verificare somme o integrità di dati tra un prover e un verifier. Qui faremo una versione molto semplificata: il client proverà di conoscere dei numeri che sommano a un certo valore senza rivelarli direttamente.",
-    "url": "https://salvatorecapolupo.github.io/sum-check-protocol/",
-    "classe": "5"
-  },
-  {
-    "name": "[ SISTEMI ] surviving-ipv4",
-    "description": "Sopravvivere a IPv4. ",
-    "url": "https://salvatorecapolupo.github.io/surviving-ipv4/",
-    "classe": "4,5"
-  },
-  {
-    "name": "[ TPSIT, SISTEMI ] tcpudp",
-    "description": "Qual è la differenza tra TCP e UDP?",
-    "url": "https://salvatorecapolupo.github.io/tcpudp/",
-    "classe": "4,5"
-  },
-  {
-    "name": "[ INFORMATICA, TPSIT ] thetree",
-    "description": "Tree Sorting Game - Gioco in versione alha",
-    "url": "https://salvatorecapolupo.github.io/thetree/",
-    "classe": "3"
-  },
-  {
-    "name": "[ INFORMATICA, TPSIT ] tpsit-python",
-    "description": "Archivio TPSIT per Python (alpha)",
-    "url": "https://github.com/salvatorecapolupo/tpsit-python",
-    "classe": "4"
-  },
-  {
-    "name": "[ PROGETTI OPEN ] ungioco (alpha)",
-    "description": "Avventura grafica in versione alpha - HTML / JS based",
-    "url": "https://salvatorecapolupo.github.io/ungioco/",
-    "classe": "1,2,3,4,5"
-  },
-  {
-    "name": "[ INFORMATICA, SISTEMI, TPSIT ] universal",
-    "description": "Convertitore MiB byte bit e quant'altro",
-    "url": "https://github.com/salvatorecapolupo/universal",
-    "classe": "3"
-  },
-  {
-    "name": "[ INFORMATICA, TPSIT ] unusable",
-    "description": "unusable è unusable: inutilizzabile. ",
-    "url": "https://salvatorecapolupo.github.io/unusable/",
-    "classe": "4,5"
-  },
-  {
-    "name": "[ SISTEMI ] vigenere",
-    "description": "Cifrare di Vigenere online",
-    "url": "https://salvatorecapolupo.github.io/vigenere/",
-    "classe": "4"
-  },
-  {
-    "name": "[ SISTEMI ] vlsm",
-    "description": "VLSM - Network Planner",
-    "url": "https://salvatorecapolupo.github.io/vlsm/",
-    "classe": "4"
-  },
-  {
-    "name": "[ PROGETTI OPEN ] ziuq",
-    "description": "Gioco interattivo - Indovina la domanda a partire dalla risposta",
-    "url": "https://salvatorecapolupo.github.io/ziuq/",
-    "classe": "1,2,3,4,5"
-  }
-,
-    {
-    "name": "[ TPSIT ] IEEE 754 - Virgola mobile (32)",
-    "description": "Conversione decimale - binario e viceversa, secondo uno degli algoritmi numerici più famosi al mondo.",
-    "url": "https://salvatorecapolupo.github.io/ieee754",
-    "classe": "3,4"
-  },
-  {
-    "name": "[ TPSIT ] Quiz interattivi (alpha)",
-    "description": "Quiz interattivi da personalizzare.",
-    "url": "https://salvatorecapolupo.github.io/quiz",
-    "classe": "1,2,3,4,5"
-  },
-  {
-    "name": "[ TPSIT ] Macchina di Turing interattiva (alpha)",
-    "description": "Come funziona una macchina di Turing, mediante semplici esempi di codice.",
-    "url": "https://salvatorecapolupo.github.io/turing-machine",
-    "classe": "4,5"
-  },
-  {
-    "name": "[ TPSIT ] Game - Tabella ASCII",
-    "description": "Comprendere la codifica della tabella ASCII originale a 7 bit.",
-    "url": "https://salvatorecapolupo.github.io/ASCII",
-    "classe": "2,3"
-  },
-  {
-    "name": "[ TPSIT, Informatica ] 4java - Corso Java interattivo",
-    "description": "Dalle basi fino ai thread. Include tutti i concetti di programmazione più utili e propone esercizi con esempi mirati e auto-correzione.",
-    "url": "https://salvatorecapolupo.github.io/4java",
+    "name": "[ SISTEMI, TPSIT ] powershell-quiz",
+    "description": "Quiz per mettere alla prova le proprie conoscenze sulla PowerShell di Windows.",
+    "url": "https://salvatorecapolupo.github.io/powershell-quiz/",
     "classe": "3,4"
   },
   {
@@ -763,498 +510,6 @@
     "classe": "3"
   },
   {
-    "name": "[ Sistemi, TPSIT ] Bluetooth (BT) ",
-    "description": "(Demo alpha)",
-    "url": "https://salvatorecapolupo.github.io/BT",
-    "classe": "4"
-  },
-  {
-    "name": "[ TPSIT ] Von Neumann Machine ",
-    "description": "Emulatore della macchina di Von Neumann (semplificata)",
-    "url": "https://vonsim.guglio.net/",
-    "classe": "3"
-  },
-  {
-    "name": "[ INFORMATICA ] Array e Matrici in C++",
-    "description": "Dispensa su array e matrici in C++, con esempi pratici e principali operazioni.",
-    "url": "https://salvatorecapolupo.github.io/about-me/PDF/C++_Array_e_Matrici.pdf",
-    "classe": "2,3"
-  },
-  {
-    "name": "[ INFORMATICA ] Fizz Buzz",
-    "description": "Esercizio Fizz Buzz in C++, utile per apprendere strutture di controllo e logica di programmazione.",
-    "url": "https://salvatorecapolupo.github.io/about-me/PDF/C++_informatica_Fizz_Buzz.pdf",
-    "classe": "1,2"
-  },
-  {
-    "name": "[ INFORMATICA, SISTEMI, TPSIT ] Aritmetica modulo N",
-    "description": "Introduzione all'aritmetica modulare, con definizioni, proprietà ed esempi applicativi.",
-    "url": "https://salvatorecapolupo.github.io/about-me/PDF/Dispensa_aritmetica_modulo_N.pdf",
-    "classe": "3,4"
-  },
-  {
-    "name": "[ SISTEMI ] Topologie delle reti",
-    "description": "Panoramica delle principali topologie di rete, con vantaggi, svantaggi e casi d'uso.",
-    "url": "https://salvatorecapolupo.github.io/about-me/PDF/Dispensa_topologie_di_rete.pdf",
-    "classe": "3,4"
-  },
-  {
-    "name": "[ INFORMATICA, SISTEMI, TPSIT ] IA - Intelligenza Artificiale Generativa - like a pro",
-    "description": "Guida pratica all'utilizzo dell'intelligenza artificiale generativa per studio, produttività e sviluppo di competenze.",
-    "url": "https://salvatorecapolupo.github.io/about-me/PDF/IA_like_a_pro-capolupo.pdf",
-    "classe": "5"
-  },
-  {
-    "name": "[ SISTEMI ] Server RADIUS",
-    "description": "Dispensa sul protocollo RADIUS per autenticazione, autorizzazione e accounting nelle reti.",
-    "url": "https://salvatorecapolupo.github.io/about-me/PDF/RADIUS.pdf",
-    "classe": "4"
-  },
-  {
-    "name": "[ TPSIT ] RESTful API",
-    "description": "Introduzione ai principi delle RESTful API, ai metodi HTTP e alla progettazione di servizi web.",
-    "url": "https://salvatorecapolupo.github.io/about-me/PDF/RESTful_API.pdf",
-    "classe": "4,5"
-  },
-  {
-    "name": "[ SISTEMI, TPSIT ] MFA (Multi-Factory Authentication)",
-    "description": "Guida all'autenticazione multifattore (MFA), ai vantaggi e ai principali metodi di verifica dell'identità.",
-    "url": "https://salvatorecapolupo.github.io/about-me/PDF/autenticazione_MFA.pdf",
-    "classe": "4,5"
-  },
-  {
-    "name": "[ TPSIT, GPOI ] Business Continuity",
-    "description": "Introduzione alla business continuity e alle strategie per garantire la continuità operativa di un'organizzazione.",
-    "url": "https://salvatorecapolupo.github.io/about-me/PDF/business_continuity.pdf",
-    "classe": "5"
-  },
-  {
-    "name": "[ SISTEMI, TPSIT ] Firma digitale e firma elettronica",
-    "description": "Confronto tra firma digitale e firma elettronica, con aspetti tecnici, normativi e applicativi.",
-    "url": "https://salvatorecapolupo.github.io/about-me/PDF/firma_digitale_o_elettronica.pdf",
-    "classe": "4,5"
-  },
-  {
-    "name": "[ TPSIT ] Guida JS - Introduzione",
-    "description": "Guida introduttiva a JavaScript con sintassi di base, variabili, funzioni ed esempi pratici.",
-    "url": "https://salvatorecapolupo.github.io/about-me/PDF/guida_JS-1.pdf",
-    "classe": "3"
-  },
-  {
-    "name": "[ INFORMATICA, TPSIT ] IA - Cos'è Hugging Face",
-    "description": "Introduzione alla piattaforma Hugging Face e all'utilizzo di modelli di intelligenza artificiale open source.",
-    "url": "https://salvatorecapolupo.github.io/about-me/PDF/huggingface-capolupo.pdf",
-    "classe": "5"
-  },
-  {
-    "name": "[ SISTEMI ] Assembly - Ragionando sul linguaggio",
-    "description": "Dispensa dedicata ai concetti fondamentali della programmazione Assembly e al funzionamento dell'architettura del processore.",
-    "url": "https://salvatorecapolupo.github.io/about-me/PDF/ragionando-assembly-capolupo.pdf",
-    "classe": "3"
-  },
-  {
-    "name": "[ SISTEMI, TPSIT ] Reti Mobile",
-    "description": "Introduzione alle reti mobili, alle tecnologie cellulari e alla loro evoluzione dalle prime alle moderne generazioni.",
-    "url": "https://salvatorecapolupo.github.io/about-me/PDF/reti%20mobile.pdf",
-    "classe": "4"
-  },
-  {
-    "name": "[ INFORMATICA, SISTEMI, TPSIT ] Sistemi operativi",
-    "description": "Dispensa sui sistemi operativi, con focus su processi, memoria, file system e gestione delle risorse.",
-    "url": "https://salvatorecapolupo.github.io/about-me/PDF/sistemi_operativi.pdf",
-    "classe": "3"
-  },
-  {
-    "name": "[ SISTEMI ] Traccia 2026 e soluzione proposta (maturità)",
-    "description": "Svolgimento completo della seconda prova di Sistemi e Reti 2026, con analisi dei requisiti, progettazione della rete, piano di indirizzamento e risoluzione di tutti i quesiti.",
-    "url": "https://salvatorecapolupo.github.io/about-me/PDF/soluzione_sistemi_2026.pdf",
-    "classe": "5"
-  },
-  {
-    "name": "[ SISTEMI, TPSIT ] SSH",
-    "description": "Guida al protocollo SSH per l'accesso remoto sicuro, l'autenticazione e il trasferimento di file.",
-    "url": "https://salvatorecapolupo.github.io/about-me/PDF/ssh.pdf",
-    "classe": "4"
-  },
-  {
-    "name": "[ INFORMATICA, SISTEMI, TPSIT ] Prompt MS DOS - Terminale Windows",
-    "description": "Guida all'utilizzo del terminale di Windows, con i principali comandi e strumenti da riga di comando.",
-    "url": "https://salvatorecapolupo.github.io/about-me/PDF/terminale_windows_capolupo.pdf",
-    "classe": "3"
-  },
-  {
-    "name": "[ TPSIT ] Thread java e reti di Petri (cenni)",
-    "description": "Dispensa sui thread in Java, con introduzione alla concorrenza, sincronizzazione e programmazione multithread.",
-    "url": "https://salvatorecapolupo.github.io/about-me/PDF/thread_java_petri.pdf",
-    "classe": "4"
-  },
-  {
-    "name": "[ INFORMATICA ] 100",
-    "description": "JavaScript solution to the classic 123456789 = 100 puzzle, displaying every valid expression with a typewriter animation.",
-    "url": "https://salvatorecapolupo.github.io/100/",
-    "classe": "1,2"
-  },
-  {
-    "name": "[ SISTEMI ] 8086",
-    "description": "Demo funzionante con esempi svolti dell'assembly 8086, studiato al terzo anno di sistemi e reti. ",
-    "url": "https://salvatorecapolupo.github.io/8086/",
-    "classe": "3"
-  },
-  {
-    "name": "about-me",
-    "description": "Questa pagina qui :-)",
-    "url": "https://salvatorecapolupo.github.io/about-me/",
-    "classe": "0"
-  },
-  {
-    "name": "[ SISTEMI ] AES",
-    "description": "AES (Rijndael) è un algoritmo di cifratura a blocchi a chiave simmetrica adottato come standard negli USA. Opera su matrici “State” di byte 4×4 per blocchi da 128 bit; aumentando la lunghezza del blocco (fino a 256 bit) cresce il numero di colonne, pari ai bit/32.",
-    "url": "https://salvatorecapolupo.github.io/AES/",
-    "classe": "4"
-  },
-  {
-    "name": "[ INFORMATICA] allyouneedispython",
-    "description": "Automatically publishes new RSS feed articles to a Telegram channel while preventing duplicate posts.",
-    "url": "https://github.com/salvatorecapolupo/allyouneedispython",
-    "classe": "0"
-  },
-  {
-    "name": "[ INFORMATICA, SISTEMI, TPSIT ] binary-subnet",
-    "description": "Conversione Binario Decimale: Regole, Tabella e 100 Esercizi con Soluzione",
-    "url": "https://salvatorecapolupo.github.io/binary-subnet/",
-    "classe": "3,4"
-  },
-  {
-    "name": "[ INFORMATICA, MATEMATICA ] birthdayparadox",
-    "description": "Il paradosso del compleanno è un risultato controintuitivo della probabilità: in un gruppo di appena 23 persone, c'è oltre il 50% di probabilità che almeno due persone condividano lo stesso giorno di compleanno.",
-    "url": "https://salvatorecapolupo.github.io/birthdayparadox/",
-    "classe": "3,4"
-  },
-  {
-    "name": "[ SISTEMI, TPSIT ] bittorrent",
-    "description": "Come funziona il protocollo bittorrent (per sistemi e TPSIT)",
-    "url": "https://salvatorecapolupo.github.io/bittorrent/",
-    "classe": "4"
-  },
-  {
-    "name": "[ INFORMATICA, TPSIT ] bogo-sort-visualization",
-    "description": "Visualizzazione dell'algoritmo bogo sort o stupid sort.",
-    "url": "https://salvatorecapolupo.github.io/bogo-sort-visualization/",
-    "classe": "2,3"
-  },
-  {
-    "name": "[ INFORMATICA, TPSIT ] bubble-sort-visualization",
-    "description": "Visualizzazione dell'algoritmo bubble sort.",
-    "url": "https://salvatorecapolupo.github.io/bubble-sort-visualization/",
-    "classe": "2,3"
-  },
-  {
-    "name": "[ INFORMATICA ] chatbot",
-    "description": "Chatbot rogersiano, versione alpha. ",
-    "url": "https://salvatorecapolupo.github.io/chatbot/",
-    "classe": "5"
-  },
-  {
-    "name": "[ INFORMATICA, TPSIT ] classificatore",
-    "description": "Funzionamento di un classificatore KNN semplificato. Puro JS. ",
-    "url": "https://salvatorecapolupo.github.io/classificatore/",
-    "classe": "5"
-  },
-  {
-    "name": "[ INFORMATICA, TPSIT ] code-challenge-cpp-js",
-    "description": "",
-    "url": "https://salvatorecapolupo.github.io/code-challenge-cpp-js/",
-    "classe": "3"
-  },
-  {
-    "name": "[ INFORMATICA, TPSIT ] code-challenge-java-thread",
-    "description": "",
-    "url": "https://salvatorecapolupo.github.io/code-challenge-java-thread/",
-    "classe": "4"
-  },
-  {
-    "name": "[ INFORMATICA, TPSIT ] codewall",
-    "description": "Mostra un pezzo di codice con parti mancanti, e dovrai completarlo. ",
-    "url": "https://salvatorecapolupo.github.io/codewall/",
-    "classe": "2,3"
-  },
-  {
-    "name": "[ INFORMATICA, TPSIT ] Collatz",
-    "description": "The Collatz Conjecture, or problem, proposes that starting with any positive integer , repeating the rules—if even, divide by 2 ( ); if odd, triple plus one ( )—will always eventually reach 1. ",
-    "url": "https://salvatorecapolupo.github.io/Collatz/",
-    "classe": "2,3"
-  },
-  {
-    "name": "[ INFORMATICA, TPSIT ] colorguess",
-    "description": "Indovina il colore esadecimale. ",
-    "url": "https://salvatorecapolupo.github.io/colorguess/",
-    "classe": "1,2"
-  },
-  {
-    "name": "[ INFORMATICA, TPSIT ] completalo",
-    "description": "Completalo è un quiz interattivo di recupero competenze progettato per allenare futuri programmatori a fare uso della logica, dell'intuito, della capacità di inferenza e di deduzione. Metti alla prova la tua conoscenza della sintassi HTML e C++ riempiendo gli spazi vuoti direttamente all'interno di snippet di codice reali.",
-    "url": "https://salvatorecapolupo.github.io/completalo/",
-    "classe": "2,3"
-  },
-  {
-    "name": "[ SISTEMI, TPSIT ] convertiamo",
-    "description": "Convertitore hex decimale binario ",
-    "url": "https://salvatorecapolupo.github.io/convertiamo/",
-    "classe": "3"
-  },
-  {
-    "name": "[ INFORMATICA, TPSIT ] Crafty",
-    "description": "JavaScript Game Engine",
-    "url": "https://github.com/salvatorecapolupo/Crafty",
-    "classe": "0"
-  },
-  {
-    "name": "[ SISTEMI, TPSIT ] crittografia",
-    "description": "Mirror from http://highschool.spsd.org/crypt/index.html - All rights reserved. Repository only. for educational purposes. ",
-    "url": "https://salvatorecapolupo.github.io/crittografia/",
-    "classe": "4"
-  },
-  {
-    "name": "[ SISTEMI, TPSIT ] cryptography",
-    "description": "Un simulatore online del funzionamento della crittografia simmetrica e asimmetrica.",
-    "url": "https://salvatorecapolupo.github.io/cryptography/",
-    "classe": "4"
-  },
-  {
-    "name": "[ SISTEMI, TPSIT ] cryptography-basics",
-    "description": "Risolutore automatico con spiegazione dei passaggi dell'algoritmo RSA. Funzione hash spiegata con simulatore. ",
-    "url": "https://salvatorecapolupo.github.io/cryptography-basics/",
-    "classe": "5"
-  },
-  {
-    "name": "[ INFORMATICA, SISTEMI, TPSIT ] didattica",
-    "description": "Informatica a scuola - Didattica",
-    "url": "https://salvatorecapolupo.github.io/didattica/",
-    "classe": "1,2,3,4,5"
-  },
-  {
-    "name": "[ TPSIT ] Didattimizzazione",
-    "description": "Un test di pagina ottimizzata per la SEO, secondo le linee guida di Google",
-    "url": "https://salvatorecapolupo.github.io/Didattimizzazione/",
-    "classe": "0"
-  },
-  {
-    "name": "[ INFORMATICA, SISTEMI, TPSIT ] documenti-scuola-informatica",
-    "description": "Linee guida, documenti ufficiali e quant'altro, raccolto in un singolo repository.",
-    "url": "https://github.com/salvatorecapolupo/documenti-scuola-informatica",
-    "classe": "0"
-  },
-  {
-    "name": "duplicate-radar",
-    "description": "Scansione batch dei post duplicati in WordPress — leggero, sicuro, senza dipendenze esterne. Batch scanning for duplicate WordPress posts — lightweight, secure, no external dependencies.",
-    "url": "https://github.com/salvatorecapolupo/duplicate-radar",
-    "classe": "0"
-  },
-  {
-    "name": "[ SISTEMI ] emu8086",
-    "description": "Emulator 8086",
-    "url": "https://salvatorecapolupo.github.io/emu8086/",
-    "classe": "3"
-  },
-  {
-    "name": "[ INFORMATICA, SISTEMI, TPSIT ] erconverter",
-    "description": "Convertitore binario / decimale / esadecimale (corso di sistemi e reti)",
-    "url": "https://salvatorecapolupo.github.io/erconverter/",
-    "classe": "3"
-  },
-  {
-    "name": "[ INFORMATICA, SISTEMI, TPSIT ] frattali",
-    "description": "Foresta di Felci Frattali Animata",
-    "url": "https://salvatorecapolupo.github.io/frattali/",
-    "classe": "3,4"
-  },
-  {
-    "name": "[ INFORMATICA, SISTEMI, TPSIT ] generatore-di-password",
-    "description": "Password solide, one-shot e generate con algoritmo sicuro. Non memorizzate sul server.",
-    "url": "https://salvatorecapolupo.github.io/generatore-di-password/",
-    "classe": "1,2,3,4,5"
-  },
-  {
-    "name": "[ TPSIT ] gladiatorijson",
-    "description": "IA Battle Arena in JSON",
-    "url": "https://salvatorecapolupo.github.io/gladiatorijson/",
-    "classe": "4,5"
-  },
-  {
-    "name": "[ INFORMATICA, SISTEMI, TPSIT ] grabroom",
-    "description": "A powerful Google Apps Script utility that automatically crawls your entire Google Classroom—including Coursework, Announcements, and Materials—to extract all attachments. It renames and flattens everything into a single, chronologically ordered Google Drive folder.",
-    "url": "https://github.com/salvatorecapolupo/grabroom",
-    "classe": "1,2,3,4,5"
-  },
-  {
-    "name": "[ INFORMATICA, TPSIT ] hanoi",
-    "description": "Implementazione interattiva delle torri di Hanoi",
-    "url": "https://salvatorecapolupo.github.io/hanoi/",
-    "classe": "2,3"
-  },
-  {
-    "name": "[ INFORMATICA, MATEMATICA ] inevitabile",
-    "description": "Ho creato una pagina HTML + JavaScript stand-alone e responsive che simula la legge dell’inevitabilità di David Hand applicata a scenari economico-finanziari",
-    "url": "https://salvatorecapolupo.github.io/inevitabile/",
-    "classe": "4,5"
-  },
-  {
-    "name": "[ INFORMATICA, SISTEMI, TPSIT ] informatica",
-    "description": "Supporto didattico per TPSIT, sistemi e reti, informatica",
-    "url": "https://salvatorecapolupo.github.io/informatica/",
-    "classe": "1,2,3,4,5"
-  },
-  {
-    "name": "[ INFORMATICA, SISTEMI, TPSIT ] insegnareinformatica",
-    "description": "",
-    "url": "https://salvatorecapolupo.github.io/insegnareinformatica/",
-    "classe": "1,2,3,4,5"
-  },
-  {
-    "name": "[ SISTEMI, TPSIT ] ip-pubblici-privati",
-    "description": "Educazione alla sicurezza informatica - Progettazione di reti",
-    "url": "https://salvatorecapolupo.github.io/ip-pubblici-privati/",
-    "classe": "4"
-  },
-  {
-    "name": "[ SISTEMI, TPSIT ] IPv4world",
-    "description": "Mappa approssimata di tutti gli indirizzi IP (o quasi) geolocalizzati geograficamente e ricercabili. ",
-    "url": "https://salvatorecapolupo.github.io/IPv4world/",
-    "classe": "4"
-  },
-  {
-    "name": "[ TPSIT ] json",
-    "description": "Utenti da Gist JSON - Demo incompleta",
-    "url": "https://salvatorecapolupo.github.io/json/",
-    "classe": "3"
-  },
-  {
-    "name": "[ TPSIT ] jsrunner",
-    "description": "JS Playground INTERattivo",
-    "url": "https://salvatorecapolupo.github.io/jsrunner/",
-    "classe": "2,3"
-  },
-  {
-    "name": "[ TPSIT, INFORMATICA ] js_bubble_sort",
-    "description": "Bubble sort in JS - vecchia versione",
-    "url": "https://salvatorecapolupo.github.io/js_bubble_sort/",
-    "classe": "3,4,5"
-  },
-  {
-    "name": "[ TPSIT ] The Kernel Breach",
-    "description": "Versione alpha - The Kernel Breach è un mini-gioco di ruolo (RPG) testuale ambientato in un sistema operativo ostile. Vestirai i panni di un hacker il cui obiettivo è penetrare nel \"Core\" del sistema e causare un crash controllato prima che il Garbage Collector ti elimini.",
-    "url": "https://salvatorecapolupo.github.io/js_game/",
-    "classe": "3,4"
-  },
-  {
-    "name": "j[ TPSIT ] JS masterclass",
-    "description": "50 esempi di codice Javascript per micro-learning ",
-    "url": "https://github.com/salvatorecapolupo/js_masterclass",
-    "classe": "3,4"
-  },
-  {
-    "name": "[ TPSIT ] labirinto",
-    "description": "Mi sono sempre piaciuti i labirinti :-) (alpha version)",
-    "url": "https://salvatorecapolupo.github.io/labirinto/",
-    "classe": "1,2,3,4,5"
-  },
-  {
-    "name": "[ INFORMATICA ] lcg",
-    "description": "Generatore Lineare Congruenziale - LCG Multi Seed",
-    "url": "https://salvatorecapolupo.github.io/lcg/",
-    "classe": "3,4,5"
-  },
-  {
-    "name": "[ INFORMATICA, TPSIT ] LLM",
-    "description": "Mini LLM - Questo progetto è un semplice script in Python progettato per spiegare, nel modo più intuitivo possibile, il principio fondamentale alla base dei Large Language Models (LLM) come ChatGPT o dei suggeritori di testo degli smartphone: prevedere la parola successiva.",
-    "url": "https://github.com/salvatorecapolupo/LLM1",
-    "classe": "5"
-  },
-  {
-    "name": "[ INFORMATICA ] lullo-machine",
-    "description": "Ars Magna — Lullo Machine - Simulatore online",
-    "url": "https://salvatorecapolupo.github.io/lullo-machine/",
-    "classe": "1,2,3"
-  },
-  {
-    "name": "[ TPSIT ] markov",
-    "description": "catene di markov interattive - versione 1",
-    "url": "https://salvatorecapolupo.github.io/markov/",
-    "classe": "4,5"
-  },
-  {
-    "name": "[ INFORMATICA, MATEMATICA ] markoviano",
-    "description": "Questo progetto è un simulatore concettuale (o modello esemplificativo) di un'interazione utente-macchina basata su una selezione casuale e traduzione di frasi. Sebbene il codice non implementi una vera Catena di Markov nel senso stretto della probabilità di transizione tra stati.",
-    "url": "https://salvatorecapolupo.github.io/markoviano/",
-    "classe": "4,5"
-  },
-  {
-    "name": "[ INFORMATICA, MATEMATICA ] masterjs",
-    "description": "JavaScript in Contesti PRO",
-    "url": "https://salvatorecapolupo.github.io/masterjs/",
-    "classe": "4,5"
-  },
-  {
-    "name": "[ INFORMATICA, MATEMATICA ] mathjax",
-    "description": "Editor LaTeX in HTML",
-    "url": "https://salvatorecapolupo.github.io/mathjax/",
-    "classe": "1,2,3,4,5"
-  },
-  {
-    "name": "[ INFORMATICA, MATEMATICA ] mathjs",
-    "description": "MATHJS LAB: GUIDA AVANZATA (V2.0)",
-    "url": "https://salvatorecapolupo.github.io/mathjs/",
-    "classe": "1,2,3,4,5"
-  },
-  {
-    "name": "[ PROGETTI OPEN ] matrix",
-    "description": "",
-    "url": "https://salvatorecapolupo.github.io/matrix/",
-    "classe": "1,2,3,4,5"
-  },
-  {
-    "name": "[ INFORMATICA, MATEMATICA ] montyhall",
-    "description": "Simulatore del gioco di Monty Hall. È meglio cambiare scelta o rimanere sulla stessa?",
-    "url": "https://salvatorecapolupo.github.io/montyhall/",
-    "classe": "1,2,3,4,5"
-  },
-  {
-    "name": "[ SISTEMI ] network-speed-game",
-    "description": "The Network Speed Game - Calcolo della velocità di trasmissione di un file di dimensione casuale su un mezzo trasmissivo a scelta (rete unicast)",
-    "url": "https://salvatorecapolupo.github.io/network-speed-game/",
-    "classe": "3,4,5"
-  },
-  {
-    "name": "[ TPSIT ] No-as-a-service",
-    "description": "Un esempio pratico e divertente di uso delle stringhe JSON in sola lettura",
-    "url": "https://salvatorecapolupo.github.io/no/",
-    "classe": "5"
-  },
-  {
-    "name": "[ INFORMATICA, MATEMATICA, TPSIT ] 8 regine",
-    "description": "Gioco interattivo delle otto regine",
-    "url": "https://salvatorecapolupo.github.io/ottoregine/",
-    "classe": "1,2,3,4,5"
-  },
-  {
-    "name": "[ INFORMATICA ] paesaggio",
-    "description": "Paesaggio disegnato da Gemini Google in HTML - versione free",
-    "url": "https://salvatorecapolupo.github.io/paesaggio/",
-    "classe": "1,2,3,4,5"
-  },
-  {
-    "name": "[ INFORMATICA, TPSIT ] password",
-    "description": "Password Gamification",
-    "url": "https://salvatorecapolupo.github.io/password/",
-    "classe": "1,2,3,4,5"
-  },
-  {
-    "name": "[ INFORMATICA, MATEMATICA ] potenziamento-tpsit",
-    "description": "Questo progetto fornisce un'interfaccia web pulita e reattiva per tre delle operazioni di conversione più comuni e spesso tediose per sviluppatori e studenti di informatica. È costruito seguendo gli standard moderni del web (ES6+, CSS Flexbox/Grid), senza alcuna libreria esterna.",
-    "url": "https://salvatorecapolupo.github.io/potenziamento-tpsit/",
-    "classe": "3,4,5"
-  },
-  {
     "name": "[ TPSIT ] privacy",
     "description": "MASTER_FINGERPRINT_SCANNER",
     "url": "https://salvatorecapolupo.github.io/privacy/",
@@ -1273,6 +528,12 @@
     "classe": "5"
   },
   {
+    "name": "[ INFORMATICA, SISTEMI, TPSIT ] Prompt MS DOS - Terminale Windows",
+    "description": "Guida all'utilizzo del terminale di Windows, con i principali comandi e strumenti da riga di comando.",
+    "url": "https://salvatorecapolupo.github.io/about-me/PDF/terminale_windows_capolupo.pdf",
+    "classe": "3"
+  },
+  {
     "name": "[ INFORMATICA, TPSIT ] puzzlecode",
     "description": "Un gioco di programmazione per programmatori in erba.",
     "url": "https://salvatorecapolupo.github.io/puzzlecode/",
@@ -1283,6 +544,12 @@
     "description": "Visualizzazione dell'algoritmo quick sort.",
     "url": "https://salvatorecapolupo.github.io/quick-sort-visualization/",
     "classe": "3,4"
+  },
+  {
+    "name": "[ TPSIT ] Quiz interattivi (alpha)",
+    "description": "Quiz interattivi da personalizzare.",
+    "url": "https://salvatorecapolupo.github.io/quiz",
+    "classe": "1,2,3,4,5"
   },
   {
     "name": "[ INFORMATICA, TPSIT ] randomwalk",
@@ -1297,10 +564,28 @@
     "classe": "5"
   },
   {
+    "name": "[ INFORMATICA ] rehumanizer",
+    "description": "Ripulisce nel browser i testi incollati dai segnali tipici dell'IA, senza riscrivere né inventare, e mostra sempre un diff delle modifiche.",
+    "url": "https://salvatorecapolupo.github.io/rehumanizer/",
+    "classe": "4,5"
+  },
+  {
+    "name": "[ TPSIT ] RESTful API",
+    "description": "Introduzione ai principi delle RESTful API, ai metodi HTTP e alla progettazione di servizi web.",
+    "url": "https://salvatorecapolupo.github.io/about-me/PDF/RESTful_API.pdf",
+    "classe": "4,5"
+  },
+  {
     "name": "[ SISTEMI ] rete",
     "description": "Simulatore di rete e delle funzionalità di Cisco Packet Tracker, ovviamente solo in parte.",
     "url": "https://salvatorecapolupo.github.io/rete/",
     "classe": "3,4,5"
+  },
+  {
+    "name": "[ SISTEMI, TPSIT ] Reti Mobile",
+    "description": "Introduzione alle reti mobili, alle tecnologie cellulari e alla loro evoluzione dalle prime alle moderne generazioni.",
+    "url": "https://salvatorecapolupo.github.io/about-me/PDF/reti%20mobile.pdf",
+    "classe": "4"
   },
   {
     "name": "[ SISTEMI ] rfc862",
@@ -1339,6 +624,12 @@
     "classe": "4"
   },
   {
+    "name": "[ SISTEMI ] Server RADIUS",
+    "description": "Dispensa sul protocollo RADIUS per autenticazione, autorizzazione e accounting nelle reti.",
+    "url": "https://salvatorecapolupo.github.io/about-me/PDF/RADIUS.pdf",
+    "classe": "4"
+  },
+  {
     "name": "[ INFORMATICA, MATEMATICA ] simpson",
     "description": "Il paradosso di Simpson interattivo ",
     "url": "https://salvatorecapolupo.github.io/simpson/",
@@ -1349,6 +640,12 @@
     "description": "Sistema con feedback e funzione di trasferimento editabile.",
     "url": "https://salvatorecapolupo.github.io/sistema/",
     "classe": "1,2,3,4,5"
+  },
+  {
+    "name": "[ INFORMATICA, SISTEMI, TPSIT ] Sistemi operativi",
+    "description": "Dispensa sui sistemi operativi, con focus su processi, memoria, file system e gestione delle risorse.",
+    "url": "https://salvatorecapolupo.github.io/about-me/PDF/sistemi_operativi.pdf",
+    "classe": "3"
   },
   {
     "name": "[ SISTEMI ] sistemi_e_reti",
@@ -1387,6 +684,12 @@
     "classe": "4,5"
   },
   {
+    "name": "[ SISTEMI, TPSIT ] SSH",
+    "description": "Guida al protocollo SSH per l'accesso remoto sicuro, l'autenticazione e il trasferimento di file.",
+    "url": "https://salvatorecapolupo.github.io/about-me/PDF/ssh.pdf",
+    "classe": "4"
+  },
+  {
     "name": "[ SISTEMI ] sum-check-protocol",
     "description": "Questo protocollo viene spesso utilizzato per verificare somme o integrità di dati tra un prover e un verifier. Qui faremo una versione molto semplificata: il client proverà di conoscere dei numeri che sommano a un certo valore senza rivelarli direttamente.",
     "url": "https://salvatorecapolupo.github.io/sum-check-protocol/",
@@ -1405,16 +708,40 @@
     "classe": "4,5"
   },
   {
+    "name": "[ TPSIT ] The Kernel Breach",
+    "description": "Versione alpha - The Kernel Breach è un mini-gioco di ruolo (RPG) testuale ambientato in un sistema operativo ostile. Vestirai i panni di un hacker il cui obiettivo è penetrare nel \"Core\" del sistema e causare un crash controllato prima che il Garbage Collector ti elimini.",
+    "url": "https://salvatorecapolupo.github.io/js_game/",
+    "classe": "3,4"
+  },
+  {
     "name": "[ INFORMATICA, TPSIT ] thetree",
     "description": "Tree Sorting Game - Gioco in versione alha",
     "url": "https://salvatorecapolupo.github.io/thetree/",
     "classe": "3"
   },
   {
+    "name": "[ TPSIT ] Thread java e reti di Petri (cenni)",
+    "description": "Dispensa sui thread in Java, con introduzione alla concorrenza, sincronizzazione e programmazione multithread.",
+    "url": "https://salvatorecapolupo.github.io/about-me/PDF/thread_java_petri.pdf",
+    "classe": "4"
+  },
+  {
+    "name": "[ SISTEMI ] Topologie delle reti",
+    "description": "Panoramica delle principali topologie di rete, con vantaggi, svantaggi e casi d'uso.",
+    "url": "https://salvatorecapolupo.github.io/about-me/PDF/Dispensa_topologie_di_rete.pdf",
+    "classe": "3,4"
+  },
+  {
     "name": "[ INFORMATICA, TPSIT ] tpsit-python",
     "description": "Archivio TPSIT per Python (alpha)",
     "url": "https://github.com/salvatorecapolupo/tpsit-python",
     "classe": "4"
+  },
+  {
+    "name": "[ SISTEMI ] Traccia 2026 e soluzione proposta (maturità)",
+    "description": "Svolgimento completo della seconda prova di Sistemi e Reti 2026, con analisi dei requisiti, progettazione della rete, piano di indirizzamento e risoluzione di tutti i quesiti.",
+    "url": "https://salvatorecapolupo.github.io/about-me/PDF/soluzione_sistemi_2026.pdf",
+    "classe": "5"
   },
   {
     "name": "[ PROGETTI OPEN ] ungioco (alpha)",
@@ -1445,6 +772,12 @@
     "description": "VLSM - Network Planner",
     "url": "https://salvatorecapolupo.github.io/vlsm/",
     "classe": "4"
+  },
+  {
+    "name": "[ TPSIT ] Von Neumann Machine ",
+    "description": "Emulatore della macchina di Von Neumann (semplificata)",
+    "url": "https://vonsim.guglio.net/",
+    "classe": "3"
   },
   {
     "name": "[ PROGETTI OPEN ] ziuq",
